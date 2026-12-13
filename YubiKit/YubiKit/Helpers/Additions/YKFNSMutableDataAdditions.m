@@ -34,7 +34,7 @@
 - (void)ykf_appendShortWithTag:(UInt8)tag data:(NSUInteger)data {
     YKFParameterAssertReturn(tag > 0);
     NSMutableData *shortData =  [[NSMutableData alloc] init];
-    [shortData ykf_appendByte: data & 0xff00 >> 8];
+    [shortData ykf_appendByte: (data >> 8) & 0xff];
     [shortData ykf_appendByte: data & 0xff];
     [self ykf_appendEntryWithTag:tag data:shortData];
 }

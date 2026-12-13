@@ -211,6 +211,7 @@
 		B4182F7F2D80307000044C30 /* YKFSCP11KeyParams.m in Sources */ = {isa = PBXBuildFile; fileRef = B4182F7E2D80307000044C30 /* YKFSCP11KeyParams.m */; };
 		B4182F822D80458100044C30 /* YKFSCPProcessor.m in Sources */ = {isa = PBXBuildFile; fileRef = B4182F812D80458100044C30 /* YKFSCPProcessor.m */; };
 		B41B6F9A27A96B760062C377 /* YKFTLVRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = B41B6F9927A96B760062C377 /* YKFTLVRecord.m */; };
+		B41B6FA127A97DB40062C3AA /* YKFNSMutableDataAdditionsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = B41B6FA027A97DB40062C3AA /* YKFNSMutableDataAdditionsTests.m */; };
 		B41B6F9C27A97DB40062C377 /* YKFTLVRecordTests.m in Sources */ = {isa = PBXBuildFile; fileRef = B41B6F9B27A97DB40062C377 /* YKFTLVRecordTests.m */; };
 		B428498C2C22DA730000F8CF /* YKFPIVBioMetadata.m in Sources */ = {isa = PBXBuildFile; fileRef = B428498B2C22DA730000F8CF /* YKFPIVBioMetadata.m */; };
 		B428498F2C2305EA0000F8CF /* YKFInvalidPinError.m in Sources */ = {isa = PBXBuildFile; fileRef = B428498E2C2305EA0000F8CF /* YKFInvalidPinError.m */; };
@@ -659,6 +660,7 @@
 		B4182F812D80458100044C30 /* YKFSCPProcessor.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = YKFSCPProcessor.m; sourceTree = "<group>"; };
 		B41B6F9827A96B5B0062C377 /* YKFTLVRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = YKFTLVRecord.h; sourceTree = "<group>"; };
 		B41B6F9927A96B760062C377 /* YKFTLVRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = YKFTLVRecord.m; sourceTree = "<group>"; };
+		B41B6FA027A97DB40062C3AA /* YKFNSMutableDataAdditionsTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = YKFNSMutableDataAdditionsTests.m; sourceTree = "<group>"; };
 		B41B6F9B27A97DB40062C377 /* YKFTLVRecordTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = YKFTLVRecordTests.m; sourceTree = "<group>"; };
 		B428498A2C22DA730000F8CF /* YKFPIVBioMetadata.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = YKFPIVBioMetadata.h; sourceTree = "<group>"; };
 		B428498B2C22DA730000F8CF /* YKFPIVBioMetadata.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = YKFPIVBioMetadata.m; sourceTree = "<group>"; };
@@ -945,6 +947,7 @@
 				9529CBC0214927D80041D2F8 /* YKFU2FServiceTests.m */,
 				A54DCC0223F2147500E95259 /* YKNSStringAdditionTests.m */,
 				950C70082298095F00E48458 /* YubiKitDeviceCapabilitiesTests.m */,
+				B41B6FA027A97DB40062C3AA /* YKFNSMutableDataAdditionsTests.m */,
 				B41B6F9B27A97DB40062C377 /* YKFTLVRecordTests.m */,
 			);
 			path = Tests;
@@ -1509,6 +1512,7 @@
 				950C700C22980CFE00E48458 /* FakeUIDevice.m in Sources */,
 				9564333620A5C03C007621BD /* YKFOTPTokenParserTests.m in Sources */,
 				956884C120AAD98500E0F72C /* YKFNFCOTPServiceTests.m in Sources */,
+				B41B6FA127A97DB40062C3AA /* YKFNSMutableDataAdditionsTests.m in Sources */,
 				B41B6F9C27A97DB40062C377 /* YKFTLVRecordTests.m in Sources */,
 				9529CBC1214927D80041D2F8 /* YKFU2FServiceTests.m in Sources */,
 				957D869921B825B4004ABF86 /* YKFSmartCardInterfaceTests.m in Sources */,
