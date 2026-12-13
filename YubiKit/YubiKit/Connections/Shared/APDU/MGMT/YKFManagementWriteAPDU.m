@@ -53,7 +53,7 @@ static UInt8 const YKFManagementConfigurationTagsReboot = 0x0c;
     }
     
     if (configuration.isNFCRestricted) {
-        [configData ykf_appendShortWithTag:YKFManagementTagNFCRestricted data:0x01];
+        [configData ykf_appendUInt8EntryWithTag:YKFManagementTagNFCRestricted value:0x01];
     }
     
     NSMutableData *rawRequest = [[NSMutableData alloc] init];
